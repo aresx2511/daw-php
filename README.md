@@ -16,7 +16,6 @@ Los puedes ver funcionando en mi web: https://aresdaw204.es
 | `objects_exercise` | Clases y herencia |
 | `photo_exercise` | Álbum de fotos con subida de imágenes |
 | `examen_Ares_Álvarez_Parada` | Examen de la 1ª evaluación: agenda con ficheros |
-| `forms_explicacion`, `files_profe` | Ejemplos del profesor que vimos en clase |
 
 `pruebabd.php` es una plantilla de conexión a MySQL con PDO. Tienes que poner tu usuario y contraseña.
 
